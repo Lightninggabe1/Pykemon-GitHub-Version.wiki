@@ -11,4 +11,6 @@
 
 
 Links:
-Changelog:
+
+Changelog:https://github.com/Lightninggabe1/Pykemon-GitHub-Version/wiki/Changelog
+
