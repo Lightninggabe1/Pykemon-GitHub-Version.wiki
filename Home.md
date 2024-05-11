@@ -6,7 +6,8 @@
 
 
 
-![View recent photos 5](https://github.com/Lightninggabe1/Pykemon-GitHub-Version/assets/169454683/a8216be5-2812-475f-bac4-54a9ae8e1a9b)
+![View recent photos 6 : Pykémon logo updated(with Ultra Ball)](https://github.com/Lightninggabe1/Pykemon-GitHub-Version/assets/169454683/310d12a9-8eef-4202-93c5-1cf1f666ac59)
+
 
 
 
